@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "hotmod",
+  "version": "${version}",
+  "name": "HotMod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/hotmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "LT.hotmod.client.HotmodDataGenerator"
+    ],
+    "client": [
+      "LT.hotmod.client.HotmodClient"
+    ],
+    "main": [
+      "LT.hotmod.Hotmod"
+    ]
+  },
+  "mixins": [
+    "hotmod.mixins.json",
+    {
+      "config": "hotmod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
