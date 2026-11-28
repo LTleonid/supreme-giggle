@@ -3,6 +3,8 @@ package LT.hotmod;
 
 
 import jogamp.common.util.SyncedBitfield;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import org.lwjgl.system.ffm.mapping.Mapping;
 
@@ -44,11 +46,10 @@ public class MultiblockBuilder {
     //Нужен словарик для записи блока к букве
     Map<Character, BlockRule> Rules; // Какой Character, еба там кода внутри
 
-
+    List<PatternLayer> Layers = new ArrayList<PatternLayer>();
     //Теперь это надо построить
     void Build(){
         // Валидная форма для будущей проверки структуры
-        List<PatternLayer> Layers = new ArrayList<PatternLayer>();
         for (int y = 0; y <= LayerArray.size(); y++){
             for (int x = 0; x <= LayerArray.get(y).length ; x++){
                 for (int z = 0; z <= LayerArray.get(y)[x].length(); z++){
@@ -62,6 +63,21 @@ public class MultiblockBuilder {
             }
         }
     }
-    //Окей, у меня есть относительные корды блоков, а от чего смотреть то??
 
+    //Окей, у меня есть относительные корды блоков, а от чего смотреть то??
+    //Нужно смотреть от блока для клика, ага
+
+    //Валидация постройки
+    Boolean Check(Level level, BlockPos PosController){
+        for (PatternLayer layer : Layers){
+            //Нужно получить корду блока и считать от неё по слойно
+            BlockPos pos = PosController.offset(layer.Dx, layer.Dy, layer.Dz);
+            BlockState state = level.getBlockState(pos);
+            if(!layer.Rule.predicate.test(state)){
+                return false;
+            }
+
+        }
+        return true;
+    }
 }
