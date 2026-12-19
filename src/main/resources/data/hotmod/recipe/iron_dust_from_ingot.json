@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "hotmod:hammer"
+  ],
+  "result": {
+    "id": "hotmod:iron_dust",
+    "count": 1
+  }
+}

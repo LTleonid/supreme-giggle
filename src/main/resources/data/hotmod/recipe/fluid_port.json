@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " b ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "b": "minecraft:bucket",
+    "c": "hotmod:copper_casing"
+  },
+  "result": {
+    "id": "hotmod:fluid_port",
+    "count": 1
+  }
+}

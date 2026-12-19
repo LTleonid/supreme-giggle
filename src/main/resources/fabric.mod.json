@@ -10,9 +10,6 @@
   "icon": "assets/hotmod/icon.png",
   "environment": "*",
   "entrypoints": {
-    "fabric-datagen": [
-      "LT.hotmod.client.HotmodDataGenerator"
-    ],
     "client": [
       "LT.hotmod.client.HotmodClient"
     ],
@@ -20,13 +17,6 @@
       "LT.hotmod.Hotmod"
     ]
   },
-  "mixins": [
-    "hotmod.mixins.json",
-    {
-      "config": "hotmod.client.mixins.json",
-      "environment": "client"
-    }
-  ],
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",

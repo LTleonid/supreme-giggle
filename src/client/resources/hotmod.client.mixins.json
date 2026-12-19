@@ -4,6 +4,7 @@
   "package": "LT.hotmod.mixin.client",
   "compatibilityLevel": "JAVA_25",
   "client": [
+    "LevelRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1

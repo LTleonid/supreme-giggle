@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["i i", " i ", "i i"],
+  "key": {"i": "hotmod:iron_plastina"},
+  "result": {"id": "hotmod:item_pipe", "count": 6}
+}

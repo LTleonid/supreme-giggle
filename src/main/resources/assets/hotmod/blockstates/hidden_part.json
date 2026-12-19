@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "kind=0": {
+      "model": "minecraft:block/air"
+    },
+    "kind=1": {
+      "model": "minecraft:block/air"
+    },
+    "kind=2": {
+      "model": "minecraft:block/air"
+    },
+    "kind=3": {
+      "model": "minecraft:block/air"
+    },
+    "kind=4": {
+      "model": "minecraft:block/air"
+    },
+    "kind=5": {
+      "model": "minecraft:block/air"
+    },
+    "kind=6": {
+      "model": "minecraft:block/air"
+    },
+    "kind=7": {
+      "model": "minecraft:block/air"
+    },
+    "kind=8": {
+      "model": "minecraft:block/air"
+    }
+  }
+}

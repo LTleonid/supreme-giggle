@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "iii",
+    "i i",
+    "ifi"
+  ],
+  "key": {
+    "i": "hotmod:iron_casing",
+    "f": "hotmod:fluid_port"
+  },
+  "result": {
+    "id": "hotmod:boiler",
+    "count": 1
+  }
+}

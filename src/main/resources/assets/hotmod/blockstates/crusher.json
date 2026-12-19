@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hotmod:block/crusher", "y": 0 },
+    "facing=east":  { "model": "hotmod:block/crusher", "y": 90 },
+    "facing=south": { "model": "hotmod:block/crusher", "y": 180 },
+    "facing=west":  { "model": "hotmod:block/crusher", "y": 270 }
+  }
+}

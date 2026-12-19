@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ggg",
+    "cdc",
+    "ipi"
+  ],
+  "key": {
+    "g": "minecraft:glass",
+    "c": "hotmod:copper_plastina",
+    "d": "minecraft:daylight_detector",
+    "i": "hotmod:iron_palka",
+    "p": "hotmod:energy_port"
+  },
+  "result": {
+    "id": "hotmod:solar_panel",
+    "count": 1
+  }
+}

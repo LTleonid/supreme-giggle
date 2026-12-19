@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "hotmod:copper_casing",
+    "hotmod:iron_casing",
+    "hotmod:energy_port",
+    "hotmod:fluid_port",
+    "hotmod:item_port",
+    "hotmod:machine_core",
+    "hotmod:pipe",
+    "hotmod:wire",
+    "hotmod:heavy_workbench"
+  ]
+}

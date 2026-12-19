@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:shears",
+    "hotmod:copper_plastina"
+  ],
+  "result": {
+    "id": "hotmod:copper_provolka",
+    "count": 4
+  }
+}

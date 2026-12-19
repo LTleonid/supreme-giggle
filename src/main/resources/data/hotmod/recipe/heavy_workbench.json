@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "iii",
+    "pwp",
+    "pbp"
+  ],
+  "key": {
+    "i": "hotmod:iron_plastina",
+    "p": "hotmod:iron_palka",
+    "w": "minecraft:crafting_table",
+    "b": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "hotmod:heavy_workbench",
+    "count": 1
+  }
+}

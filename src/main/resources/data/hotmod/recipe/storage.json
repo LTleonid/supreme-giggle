@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["iii","ici","iii"],
+  "key": {"i": "hotmod:iron_plastina", "c": "minecraft:chest"},
+  "result": {"id": "hotmod:storage", "count": 1}
+}

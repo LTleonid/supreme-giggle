@@ -1,3 +1,4 @@
+// Плагины: Fabric Loom (сборка и запуск мода) и maven-publish.
 plugins {
     id 'net.fabricmc.fabric-loom' version '1.19-SNAPSHOT'
     id 'maven-publish'
@@ -10,6 +11,7 @@ base {
     archivesName = project.archives_base_name
 }
 
+// Настройки Loom: раздельные папки для общего (main) и клиентского (client) кода, описание мода hotmod.
 loom {
     splitEnvironmentSourceSets()
 
@@ -21,6 +23,7 @@ loom {
     }
 }
 
+// Генерация данных (datagen) на клиенте.
 fabricApi {
     configureDataGeneration {
         client = true
@@ -35,6 +38,7 @@ repositories {
     // for more information about repositories.
 }
 
+// Зависимости: Minecraft, Fabric Loader и Fabric API (версии берутся из gradle.properties).
 dependencies {
     // To change the versions see the gradle.properties file
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
@@ -43,6 +47,7 @@ dependencies {
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 }
 
+// При сборке подставляем версии в fabric.mod.json.
 processResources {
     inputs.property "version", project.version
     inputs.property "minecraft_version", project.minecraft_version
@@ -56,6 +61,7 @@ processResources {
     }
 }
 
+// Версия Java для компиляции (нужна Java 25).
 def targetJavaVersion = 25
 tasks.withType(JavaCompile).configureEach {
     // ensure that the encoding is set to UTF-8, no matter what the system default is
@@ -79,6 +85,7 @@ java {
     withSourcesJar()
 }
 
+// Упаковка jar: кладём файл лицензии (если он есть).
 jar {
     from("LICENSE") {
         rename { "${it}_${project.archives_base_name}" }

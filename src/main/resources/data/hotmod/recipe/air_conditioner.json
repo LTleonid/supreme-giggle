@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "iii",
+    "ifi",
+    "imi"
+  ],
+  "key": {
+    "i": "hotmod:iron_casing",
+    "f": "hotmod:fluid_port",
+    "m": "hotmod:motorchik"
+  },
+  "result": {
+    "id": "hotmod:air_conditioner",
+    "count": 1
+  }
+}

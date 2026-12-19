@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "igi",
+    "gbg",
+    "ifi"
+  ],
+  "key": {
+    "i": "hotmod:iron_casing",
+    "g": "minecraft:glass",
+    "b": "minecraft:blue_ice",
+    "f": "hotmod:fluid_port"
+  },
+  "result": {
+    "id": "hotmod:fluid_condenser",
+    "count": 1
+  }
+}
