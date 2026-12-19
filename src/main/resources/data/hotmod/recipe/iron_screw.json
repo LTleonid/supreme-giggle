@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["hotmod:iron_plastina"],
+  "result": {"id": "hotmod:iron_screw", "count": 1}
+}

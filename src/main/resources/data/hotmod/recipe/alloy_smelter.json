@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "iii",
+    "ifi",
+    "imi"
+  ],
+  "key": {
+    "i": "hotmod:iron_casing",
+    "f": "minecraft:blast_furnace",
+    "m": "hotmod:motorchik"
+  },
+  "result": {
+    "id": "hotmod:alloy_smelter",
+    "count": 1
+  }
+}

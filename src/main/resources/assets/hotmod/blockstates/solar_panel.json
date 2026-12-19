@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hotmod:block/solar_panel", "y": 0 },
+    "facing=east":  { "model": "hotmod:block/solar_panel", "y": 90 },
+    "facing=south": { "model": "hotmod:block/solar_panel", "y": 180 },
+    "facing=west":  { "model": "hotmod:block/solar_panel", "y": 270 }
+  }
+}

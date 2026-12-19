@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hotmod:block/boiler",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "hotmod:block/boiler",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hotmod:block/boiler",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hotmod:block/boiler",
+      "y": 270
+    }
+  }
+}

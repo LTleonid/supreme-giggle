@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "formed=false": {
+      "model": "hotmod:block/machine_core"
+    },
+    "formed=true": {
+      "model": "hotmod:block/machine_core"
+    }
+  }
+}

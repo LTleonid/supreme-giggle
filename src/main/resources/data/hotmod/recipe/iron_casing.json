@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " i ",
+    "imi",
+    " i "
+  ],
+  "key": {
+    "i": "hotmod:iron_plastina",
+    "m": "hotmod:hammer"
+  },
+  "result": {
+    "id": "hotmod:iron_casing",
+    "count": 1
+  }
+}

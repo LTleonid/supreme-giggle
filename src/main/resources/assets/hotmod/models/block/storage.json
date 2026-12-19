@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "hotmod:block/storage_top",
+    "front": "hotmod:block/storage_front",
+    "side": "hotmod:block/storage_side"
+  }
+}

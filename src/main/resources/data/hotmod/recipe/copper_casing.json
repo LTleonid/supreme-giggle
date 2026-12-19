@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "cmc",
+    " c "
+  ],
+  "key": {
+    "c": "hotmod:copper_plastina",
+    "m": "hotmod:hammer"
+  },
+  "result": {
+    "id": "hotmod:copper_casing",
+    "count": 1
+  }
+}

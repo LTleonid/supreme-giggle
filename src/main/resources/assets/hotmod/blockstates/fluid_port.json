@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hotmod:block/fluid_port"
+    }
+  }
+}

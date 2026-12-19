@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " p ",
+    "php",
+    " p "
+  ],
+  "key": {
+    "p": "hotmod:copper_plastina",
+    "h": "hotmod:hammer"
+  },
+  "result": {
+    "id": "hotmod:copper_shesternya",
+    "count": 2
+  }
+}

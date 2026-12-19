@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sss",
+    "   ",
+    "sss"
+  ],
+  "key": {
+    "s": "minecraft:glass"
+  },
+  "result": {
+    "id": "hotmod:pipe",
+    "count": 4
+  }
+}

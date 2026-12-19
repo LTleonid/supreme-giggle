@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hotmod:block/storage" },
+    "facing=south": { "model": "hotmod:block/storage", "y": 180 },
+    "facing=west": { "model": "hotmod:block/storage", "y": 270 },
+    "facing=east": { "model": "hotmod:block/storage", "y": 90 }
+  }
+}

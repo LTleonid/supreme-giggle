@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " h ",
+    "hch",
+    " h "
+  ],
+  "key": {
+    "h": "minecraft:hopper",
+    "c": "hotmod:copper_casing"
+  },
+  "result": {
+    "id": "hotmod:item_port",
+    "count": 1
+  }
+}

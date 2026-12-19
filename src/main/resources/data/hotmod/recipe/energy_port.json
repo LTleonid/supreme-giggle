@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " w ",
+    "wcw",
+    " w "
+  ],
+  "key": {
+    "w": "hotmod:copper_provolka",
+    "c": "hotmod:copper_casing"
+  },
+  "result": {
+    "id": "hotmod:energy_port",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "cic",
+    "wiw",
+    "gwg"
+  ],
+  "key": {
+    "c": "hotmod:copper_shesternya",
+    "i": "hotmod:iron_palka",
+    "w": "hotmod:copper_provolka",
+    "g": "hotmod:iron_shesternya"
+  },
+  "result": {
+    "id": "hotmod:motorchik",
+    "count": 1
+  }
+}

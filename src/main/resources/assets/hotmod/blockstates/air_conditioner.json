@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hotmod:block/air_conditioner", "y": 0 },
+    "facing=east":  { "model": "hotmod:block/air_conditioner", "y": 90 },
+    "facing=south": { "model": "hotmod:block/air_conditioner", "y": 180 },
+    "facing=west":  { "model": "hotmod:block/air_conditioner", "y": 270 }
+  }
+}

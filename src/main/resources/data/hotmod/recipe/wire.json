@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " sc",
+    "scs",
+    "cs "
+  ],
+  "key": {
+    "s": "minecraft:slime_ball",
+    "c": "hotmod:copper_provolka"
+  },
+  "result": {
+    "id": "hotmod:wire",
+    "count": 4
+  }
+}

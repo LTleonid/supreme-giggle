@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ipi",
+    "ici",
+    "imi"
+  ],
+  "key": {
+    "i": "hotmod:iron_casing",
+    "c": "hotmod:copper_casing",
+    "p": "minecraft:piston",
+    "m": "hotmod:motorchik"
+  },
+  "result": {
+    "id": "hotmod:crusher",
+    "count": 1
+  }
+}

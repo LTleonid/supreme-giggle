@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ccc",
+    "cfc",
+    "cmc"
+  ],
+  "key": {
+    "c": "hotmod:copper_casing",
+    "f": "hotmod:fluid_port",
+    "m": "hotmod:motorchik"
+  },
+  "result": {
+    "id": "hotmod:steam_generator_lv1",
+    "count": 1
+  }
+}

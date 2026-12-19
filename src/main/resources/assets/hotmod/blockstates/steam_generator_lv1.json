@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "hotmod:block/steam_generator_lv1", "y": 0 },
+    "facing=east":  { "model": "hotmod:block/steam_generator_lv1", "y": 90 },
+    "facing=south": { "model": "hotmod:block/steam_generator_lv1", "y": 180 },
+    "facing=west":  { "model": "hotmod:block/steam_generator_lv1", "y": 270 }
+  }
+}

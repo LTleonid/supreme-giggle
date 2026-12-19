@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sms",
+    "prp",
+    "sps"
+  ],
+  "key": {
+    "s": "hotmod:copper_shesternya",
+    "m": "hotmod:motorchik",
+    "p": "hotmod:copper_provolka",
+    "r": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "hotmod:machine_core",
+    "count": 1
+  }
+}

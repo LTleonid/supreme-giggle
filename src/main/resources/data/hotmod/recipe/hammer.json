@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "s": "minecraft:stick"
+  },
+  "pattern": [
+    " i ",
+    " si",
+    "s  "
+  ],
+  "result": {
+    "id": "hotmod:hammer",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "hotmod:hammer"
+  ],
+  "result": {
+    "id": "hotmod:iron_plastina",
+    "count": 1
+  }
+}
